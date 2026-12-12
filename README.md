@@ -289,6 +289,10 @@ npm test                      # LAUNCH_URL defaults to http://localhost:4321
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the identity and the branching rules.
 See [tests/features/README.md](tests/features/README.md) for the feature files.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 [MIT](LICENSE)
