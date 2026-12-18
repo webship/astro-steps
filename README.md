@@ -2,6 +2,10 @@
 
 # astro-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/astro-steps) · [GitHub](https://github.com/webship/astro-steps) · [Issues](https://github.com/webship/astro-steps/issues) · [Releases](https://github.com/webship/astro-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/astro-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 A [webship-js](https://webship.co/docs/webship-js/2.0.x) step pack for
 [Astro](https://astro.build) sites. It tests what Astro itself does: static
 HTML with no JavaScript by default, islands and their client directives, view
@@ -178,6 +182,12 @@ Point `LAUNCH_URL` at a **production build**: `astro build`, served by
 `astro preview` or any static host. `astro dev` adds a toolbar, the Vite client
 and different image addresses; the step "the site should be a production build"
 tells you at once when the wrong server is behind `LAUNCH_URL`.
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-astro`](https://webship.co/docs/webship-workspace/1.0.x/plugins/astro) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-astro#install).
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
